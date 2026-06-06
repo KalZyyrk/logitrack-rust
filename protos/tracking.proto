@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package tracking;
+
+service TrackingService {
+  rpc GetDriverStatus (DriverRequest) returns (DriverResponse);
+}
+
+message DriverRequest {
+  string driver_id = 1;
+}
+
+message DriverResponse {
+  string driver_id = 1;
+  string name = 2;
+  string last_status = 3;
+}
